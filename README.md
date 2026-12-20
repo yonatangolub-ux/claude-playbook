@@ -9,7 +9,7 @@
 | [METHOD.md](METHOD.md) | השיטה המלאה: 7 עקרונות, 7 שלבים, תבנית סשן, 3 רמות בדיקה, מלכודות |
 | [STORY.md](STORY.md) | סיפור לדוגמה: דניאל בונה את "מסלול", צעד אחרי צעד |
 | [CHECKLIST.md](CHECKLIST.md) | צ'קליסט לפרויקט חדש |
-| [LESSONS.md](LESSONS.md) | מה למדנו מפרויקטים אמיתיים שנבנו בשיטה |
+| [LESSONS.md](LESSONS.md) | מה למדנו מפרויקטים אמיתיים, כולל הטעויות והיכולות של Claude. Claude טוען אותו בתחילת כל סשן |
 | [GITHUB.md](GITHUB.md) | Git ו-GitHub בלי קוד: ריפו, קומיט, ענף, push, Pages ועוד |
 | [template/](template/) | קבצי הפתיחה של כל פרויקט חדש |
 
